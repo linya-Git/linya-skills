@@ -43,5 +43,6 @@ skills/<skill 名>/
 | Skill | 用途 |
 |---|---|
 | [`llm-serving-optimization`](skills/llm-serving-optimization/SKILL.md) | 大模型推理吞吐/延迟优化、多芯片 serving 评测、判断路线是否到顶、复盘优化过程；六步闭环 + 七个思考模型 + 杠杆阶梯 + 五遍审查，附预算计算器与竞赛案例 |
+| [`project-dev-workflow`](skills/project-dev-workflow/SKILL.md) | 跨项目开发流程：先读现状、需求对齐、最小切片、测试优先、证据分级、文档同步、规范提交；单文件，不绑定项目 |
 
 `llm-serving-optimization` 自带一份真实竞赛案例（`references/cases/flagos-s2/`），其中包含公开榜单上的队伍名与判罚记录，仅供方法复盘参考。
