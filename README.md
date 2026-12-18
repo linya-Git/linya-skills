@@ -46,3 +46,7 @@ skills/<skill 名>/
 | [`project-dev-workflow`](skills/project-dev-workflow/SKILL.md) | 跨项目开发流程：先读现状、需求对齐、最小切片、测试优先、证据分级、文档同步、规范提交；单文件，不绑定项目 |
 
 `llm-serving-optimization` 自带一份真实竞赛案例（`references/cases/flagos-s2/`），其中包含公开榜单上的队伍名与判罚记录，仅供方法复盘参考。
+
+## 参考
+
+- [alchaincyf/huashu-skills](https://github.com/alchaincyf/huashu-skills) — 花叔的开源 Agent Skills 总目录（52 个 skill），本仓库的布局约定参考了它的分层与自描述思路；skill 内容均为原创。
